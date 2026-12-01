@@ -1,17 +1,17 @@
-# AGENTS.md — Advent of Code 2026
+# Advent of Code 2026
 
 Style and workflow guide for writing AoC 2026 solutions in Go. Follow these
 conventions so every day is consistent, simple to read, and fast to run.
 
 ## Repository layout
 
-- One directory per day: `aoc26/1/`, `aoc26/2/`, … `aoc26/25/`.
+- One directory per day: `aoc-2026/1/`, `aoc-2026/2/`, … `aoc-2026/25/`.
 - Each day is a self-contained Go module with four files:
   - `main.go`      — entry point, runs the parts
   - `part_one.go`  — solution to part 1
   - `part_two.go`  — solution to part 2
   - `input.txt`    — the day's input
-- `aoc26/template/` is the scaffold copied into each new day.
+- `aoc-2026/template/` is the scaffold copied into each new day.
 - `go.mod` is always `module example.com/m` (no external dependencies).
 
 ## New day checklist
