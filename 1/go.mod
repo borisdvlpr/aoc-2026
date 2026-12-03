@@ -1,3 +1,3 @@
-module example.com/m
+module example.com/1
 
 go 1.27

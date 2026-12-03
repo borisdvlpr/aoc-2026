@@ -28,7 +28,3 @@ go.work.sum
 .idea
 .vscode
 .zed
-
-# claude
-.claude
-CLAUDE.md
